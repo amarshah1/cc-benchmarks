@@ -1,0 +1,154 @@
+{
+  "arrays-basic": {
+    "completed_at": "2026-04-29T19:23:19Z",
+    "egg_count": 0,
+    "egglog_count": 6,
+    "elapsed_s": 63.95,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/arrays/basic.fpcore",
+    "smt_count": 0
+  },
+  "arrays-ops": {
+    "completed_at": "2026-04-29T19:23:27Z",
+    "egg_count": 5,
+    "egglog_count": 10,
+    "elapsed_s": 8.15,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/arrays/ops.fpcore",
+    "smt_count": 5
+  },
+  "arrays-outputs": {
+    "completed_at": "2026-04-29T19:25:50Z",
+    "egg_count": 1,
+    "egglog_count": 16,
+    "elapsed_s": 142.82,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/arrays/outputs.fpcore",
+    "smt_count": 1
+  },
+  "demo": {
+    "completed_at": "2026-04-29T20:51:24Z",
+    "egg_count": 79,
+    "egglog_count": 30,
+    "elapsed_s": 5134.3,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/demo.fpcore",
+    "smt_count": 79
+  },
+  "graphics-fidget-bear": {
+    "completed_at": "2026-04-29T20:53:29Z",
+    "egg_count": 0,
+    "egglog_count": 0,
+    "elapsed_s": 124.61,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/bear.fpcore",
+    "smt_count": 0
+  },
+  "graphics-fidget-colonnade": {
+    "completed_at": "2026-04-29T21:00:34Z",
+    "egg_count": 3,
+    "egglog_count": 2,
+    "elapsed_s": 424.73,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/colonnade.fpcore",
+    "smt_count": 3
+  },
+  "graphics-fidget-gyroid-sphere": {
+    "completed_at": "2026-04-29T21:14:00Z",
+    "egg_count": 6,
+    "egglog_count": 2,
+    "elapsed_s": 805.94,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/gyroid-sphere.fpcore",
+    "smt_count": 6
+  },
+  "graphics-fidget-hi": {
+    "completed_at": "2026-04-29T21:14:49Z",
+    "egg_count": 1,
+    "egglog_count": 2,
+    "elapsed_s": 49.09,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/hi.fpcore",
+    "smt_count": 1
+  },
+  "graphics-fidget-prospero": {
+    "completed_at": "2026-04-29T21:30:26Z",
+    "egg_count": 8,
+    "egglog_count": 2,
+    "elapsed_s": 936.8,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/prospero.fpcore",
+    "smt_count": 8
+  },
+  "graphics-fidget-quarter": {
+    "completed_at": "2026-04-29T21:30:59Z",
+    "egg_count": 1,
+    "egglog_count": 2,
+    "elapsed_s": 32.8,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/quarter.fpcore",
+    "smt_count": 1
+  },
+  "graphics-lod": {
+    "completed_at": "2026-04-29T22:03:54Z",
+    "egg_count": 24,
+    "egglog_count": 14,
+    "elapsed_s": 1975.15,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/lod.fpcore",
+    "smt_count": 24
+  },
+  "graphics-log-transform": {
+    "completed_at": "2026-04-29T22:14:25Z",
+    "egg_count": 6,
+    "egglog_count": 2,
+    "elapsed_s": 630.91,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/log-transform.fpcore",
+    "smt_count": 6
+  },
+  "graphics-pbrt": {
+    "completed_at": "2026-04-30T03:47:44Z",
+    "egg_count": 125,
+    "egglog_count": 50,
+    "elapsed_s": 19999.06,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/pbrt.fpcore",
+    "smt_count": 125
+  },
+  "hamming-machine-decide": {
+    "completed_at": "2026-04-30T03:52:27Z",
+    "egg_count": 3,
+    "egglog_count": 2,
+    "elapsed_s": 282.55,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/machine-decide.fpcore",
+    "smt_count": 3
+  },
+  "hamming-overflow-underflow": {
+    "completed_at": "2026-04-30T03:58:50Z",
+    "egg_count": 3,
+    "egglog_count": 2,
+    "elapsed_s": 383.38,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/overflow-underflow.fpcore",
+    "smt_count": 3
+  },
+  "hamming-quadratic": {
+    "completed_at": "2026-04-30T04:53:10Z",
+    "egg_count": 26,
+    "egglog_count": 8,
+    "elapsed_s": 3259.48,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/quadratic.fpcore",
+    "smt_count": 26
+  },
+  "hamming-rearrangement": {
+    "completed_at": "2026-04-30T14:53:46Z",
+    "egg_count": 30,
+    "egglog_count": 14,
+    "elapsed_s": 36035.67,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/rearrangement.fpcore",
+    "smt_count": 30
+  },
+  "hamming-series": {
+    "completed_at": "2026-04-30T15:35:19Z",
+    "egg_count": 27,
+    "egglog_count": 18,
+    "elapsed_s": 2492.74,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/series.fpcore",
+    "smt_count": 27
+  },
+  "hamming-trigonometry": {
+    "completed_at": "2026-04-30T16:08:25Z",
+    "egg_count": 20,
+    "egglog_count": 12,
+    "elapsed_s": 1985.84,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/trigonometry.fpcore",
+    "smt_count": 20
+  }
+}
