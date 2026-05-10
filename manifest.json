@@ -1,0 +1,66 @@
+{
+  "demo-iters3": {
+    "completed_at": "2026-05-10T08:18:36Z",
+    "egg_count": 225,
+    "egglog_count": 90,
+    "elapsed_s": 13233.04,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/demo.fpcore",
+    "smt_count": 225
+  },
+  "graphics-fidget-colonnade-iters3": {
+    "completed_at": "2026-05-10T10:08:56Z",
+    "egg_count": 6,
+    "egglog_count": 6,
+    "elapsed_s": 483.44,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/colonnade.fpcore",
+    "smt_count": 6
+  },
+  "graphics-fidget-gyroid-sphere-iters3": {
+    "completed_at": "2026-05-10T10:00:53Z",
+    "egg_count": 12,
+    "egglog_count": 6,
+    "elapsed_s": 1693.93,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/gyroid-sphere.fpcore",
+    "smt_count": 12
+  },
+  "graphics-fidget-prospero-iters3": {
+    "completed_at": "2026-05-10T09:32:39Z",
+    "egg_count": 0,
+    "egglog_count": 2,
+    "elapsed_s": 126.51,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/fidget/prospero.fpcore",
+    "smt_count": 0
+  },
+  "graphics-log-transform-iters3": {
+    "completed_at": "2026-05-10T10:23:33Z",
+    "egg_count": 10,
+    "egglog_count": 6,
+    "elapsed_s": 876.65,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/graphics/log-transform.fpcore",
+    "smt_count": 10
+  },
+  "hamming-machine-decide-iters3": {
+    "completed_at": "2026-05-10T10:30:40Z",
+    "egg_count": 4,
+    "egglog_count": 6,
+    "elapsed_s": 427.13,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/machine-decide.fpcore",
+    "smt_count": 4
+  },
+  "hamming-overflow-underflow-iters3": {
+    "completed_at": "2026-05-10T10:46:28Z",
+    "egg_count": 10,
+    "egglog_count": 6,
+    "elapsed_s": 947.59,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/overflow-underflow.fpcore",
+    "smt_count": 10
+  },
+  "hamming-quadratic-iters3": {
+    "completed_at": "2026-05-10T09:30:32Z",
+    "egg_count": 64,
+    "egglog_count": 24,
+    "elapsed_s": 4315.89,
+    "input": "/Users/amarshah/Desktop/Classes/Spring_2026/parallel/project/herbie/bench/hamming/quadratic.fpcore",
+    "smt_count": 64
+  }
+}
